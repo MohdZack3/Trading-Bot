@@ -1,0 +1,20 @@
+2026-03-18 16:32:42,760 - ERROR - Error: Side must be BUY or SELL
+2026-03-18 16:55:19,546 - ERROR - Error: Order failed: 'BinanceClient' object has no attribute 'client'
+2026-03-18 16:58:11,998 - INFO - Order placed: {'orderId': 12860335543, 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': '0.00'}
+2026-03-18 17:00:21,435 - INFO - Order placed: {'orderId': 12860362422, 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': '0.00'}
+2026-03-18 17:05:27,877 - INFO - Order placed: {'orderId': 12860425832, 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': '0.00'}
+2026-03-18 17:10:03,883 - ERROR - Error: 'BinanceClient' object has no attribute 'place_order'
+2026-03-18 17:10:29,820 - ERROR - Error: 'BinanceClient' object has no attribute 'place_order'
+2026-03-18 17:10:38,384 - INFO - Order placed: {'orderId': 12860490213, 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': '0.00'}
+2026-03-18 17:11:42,201 - ERROR - Error: Order failed: 'orderId'
+2026-03-18 17:14:37,640 - ERROR - Error: Order failed: 'orderId'
+2026-03-18 17:16:23,018 - ERROR - Error: Order failed: Order failed response: {}
+2026-03-18 17:18:36,421 - ERROR - Error: Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-18 17:25:29,830 - ERROR - Error: Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-18 17:28:40,053 - ERROR - Error: Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-18 17:29:31,097 - ERROR - Error: Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-18 17:29:49,693 - ERROR - Error: Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-18 17:36:59,414 - ERROR - Error: Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-18 17:38:09,989 - ERROR - Error: Order failed: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-18 17:39:02,852 - INFO - Order placed: {'orderId': 12860829029, 'status': 'FILLED', 'executedQty': '0.002', 'avgPrice': '72937.00000'}
+2026-03-18 17:42:44,872 - INFO - Order placed: {'orderId': 12860874786, 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': '0.00'}
